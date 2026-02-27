@@ -1,0 +1,201 @@
+# Timeless
+Tienda de ropa americana 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeless | Tienda de Ropa Americana</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI', sans-serif;
+background:#111;
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:80px 20px 30px;
+background:#111;
+}
+
+header h1{
+font-size:70px;
+letter-spacing:6px;
+background:linear-gradient(90deg,#d4af37,#f8e7a1);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+header p{
+color:#aaa;
+font-size:20px;
+margin-top:10px;
+}
+
+/* HERO IMAGE */
+
+.hero{
+height:450px;
+background:url('timeless.jpg') center/cover no-repeat;
+border-bottom-left-radius:80px;
+border-bottom-right-radius:80px;
+}
+
+/* SECTION */
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:36px;
+margin-bottom:20px;
+color:#d4af37;
+}
+
+.section p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+color:#ccc;
+}
+
+/* PRODUCTOS */
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#1c1c1c;
+padding:30px;
+width:250px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#222;
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+/* BOTONES */
+
+.button{
+display:inline-block;
+margin-top:25px;
+padding:12px 30px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.button:hover{
+background:#f8e7a1;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+font-size:14px;
+color:#777;
+margin-top:50px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+header h1{
+font-size:45px;
+}
+.products{
+flex-direction:column;
+align-items:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TIMELESS</h1>
+<p>Tienda de Ropa Americana</p>
+</header>
+
+<div class="hero"></div>
+
+<div class="section">
+<h2>Estilo que Trasciende</h2>
+<p>
+En Timeless seleccionamos prendas únicas, originales y con historia.  
+Moda americana auténtica con carácter y personalidad.
+</p>
+</div>
+
+<div class="section">
+<h2>Nuestras Categorías</h2>
+
+<div class="products">
+<div class="card">
+<h3>Vintage</h3>
+<p>Prendas clásicas con esencia retro.</p>
+</div>
+
+<div class="card">
+<h3>Streetwear</h3>
+<p>Estilo urbano moderno y auténtico.</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<p>Marcas seleccionadas de alta calidad.</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Visítanos</h2>
+<p>
+📍 Buenos Aires 197, A4400 Salta<br>
+📞 0387 573-3811
+</p>
+
+<a href="https://wa.me/543875733811" class="button" target="_blank">
+Contactar por WhatsApp
+</a>
+</div>
+
+<footer>
+© 2026 Timeless | Tienda de Ropa Americana
+</footer>
+
+</body>
+</html>
